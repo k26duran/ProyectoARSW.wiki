@@ -25,11 +25,11 @@ Cuándo el usuario y el conductor lleguen a un acuerdo con el valor de la carrer
 
 ## Modelo de bases de datos
 
-![](https://github.com/k26duran/ProyectoARSW/blob/master/images/BancoDeIniciativas-2018-12-08_10_27.png)
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/diagram.png)
 
 ## Modelo de componentes
 
-![](https://github.com/k26duran/ProyectoARSW/blob/master/images/BancoDeIniciativas-2018-12-08_10_27.png)
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/Components.PNG)
 
 
 
@@ -67,6 +67,9 @@ RequestMapping :  "v1/viajes"
 		}
 	}
 ```
+
+### Support browsers
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/AngularSupport.PNG)
 
 
 
