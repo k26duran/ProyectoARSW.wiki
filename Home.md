@@ -21,7 +21,7 @@ Cuándo el usuario y el conductor lleguen a un acuerdo con el valor de la carrer
 
 ## Modelo de clases.
 
-![](https://github.com/k26duran/ProyectoARSW/blob/master/images/BancoDeIniciativas-2018-12-08_10_27.png)
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/modeloClases.png)
 
 ## Modelo de bases de datos
 
