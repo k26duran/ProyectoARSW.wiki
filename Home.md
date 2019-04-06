@@ -1,6 +1,6 @@
 # EVREN DRIVER
 
-**Lenguaje manejado.**     ![90+%]( https://img.shields.io/github/languages/top/k26duran/ProyectoARSW.svg?style=for-the-badge&colorB=blue)
+**Lenguaje manejado.**     ![90+%]( https://img.shields.io/github/languages/top/k26duran/ProyectoARSW.svg?style=for-the-badge&colorB=red)
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/k26duran/ProyectoARSW.svg?style=for-the-badge)
 
