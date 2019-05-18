@@ -1,11 +1,11 @@
 
 ## Modelo de clases.
 
-![](https://github.com/k26duran/ProyectoARSW/blob/master/img/modeloClases.png)
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/DiagramaClases.png)
 
 ## Modelo de bases de datos
 
-![](https://github.com/k26duran/ProyectoARSW/blob/master/img/diagram.png)
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/DiagramaBasedeDatos.PNG)
 
 ## Modelo de componentes
 
