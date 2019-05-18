@@ -1,7 +1,4 @@
 
-# Arquitectura y diseño detallado. 
-
-
 ## Modelo de clases.
 
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/img/modeloClases.png)
