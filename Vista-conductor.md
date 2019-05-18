@@ -18,6 +18,7 @@ En ésta página se muestra toda la información personal del conductor. En ést
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/FotosConductor/PerfilConductor2.PNG)
 
 # Viajes disponibles
+Se muestra toda la información de los viajes solicitados por los pasajeros.
 
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/FotosConductor/ViajesDisponiblesConductor.PNG)
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/FotosConductor/ViajesDisponibles2.PNG)
