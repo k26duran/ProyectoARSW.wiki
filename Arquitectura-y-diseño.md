@@ -21,37 +21,8 @@
 
 [backarsw.herokuapp.com](https://backarsw.herokuapp.com/)
 
-### Servicios soportados para consumir
 
-[Controller Pasajeros](https://github.com/k26duran/ProyectoARSW/blob/master/src/main/java/edu/eci/arsw/evern/controller/PasajeroController.java)
-
-[Controller Conductor](https://github.com/k26duran/ProyectoARSW/blob/master/src/main/java/edu/eci/arsw/evern/controller/ConductorController.java)
-
-#### Metodos soportados para un viaje
-
-RequestMapping :  "v1/viajes"
-
-```java
-        @RequestMapping(method = RequestMethod.GET)
-	public ResponseEntity<?> list() {
-		try {
-			return new ResponseEntity<>(viajeServices.list(),HttpStatus.OK);
-		} catch (Exception e) {
-			return new ResponseEntity<>(e.getStackTrace(), HttpStatus.INTERNAL_SERVER_ERROR);
-		}
-	}
-
-	@PostMapping("/saveViaje")
-	public ResponseEntity<?>  create(@RequestBody Viaje viaje) {
-		try {
-			return new ResponseEntity<>(viajeServices.create(viaje), HttpStatus.CREATED);
-		} catch (Exception e) {
-			return new ResponseEntity<>(e.getStackTrace(), HttpStatus.INTERNAL_SERVER_ERROR);
-		}
-	}
-```
-
-### Support browsers
+### Support browsers bootstrap 4.1.3
 #### Mobile 
 
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/img/bootstrap4SupportMobile.PNG)
@@ -59,6 +30,10 @@ RequestMapping :  "v1/viajes"
 #### Explorer
 
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/img/bootstrap4SupportExplorer.PNG)
+
+### Support browsers JQuery 3.3.1
+
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/jqueryBrowserSupport.png)
 
 
 
