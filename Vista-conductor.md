@@ -10,13 +10,15 @@
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/FotosConductor/RegistroConductor4.PNG)
 
 # Perfil del conductor
-Toda la información personal del conductor. En ésta página también se puede actualizar la información de conductor
+En ésta página se muestra toda la información personal del conductor. En ésta página también se puede actualizar la información de conductor.
+
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/FotosConductor/PerfilConductor.PNG)
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/FotosConductor/PerfilConductor2.PNG)
 
 # Viajes disponibles
 
 ![](https://github.com/k26duran/ProyectoARSW/blob/master/FotosConductor/ViajesDisponiblesConductor.PNG)
+![](https://github.com/k26duran/ProyectoARSW/blob/master/FotosConductor/ViajesDisponibles2.PNG)
 
 # Viajes realizados
 
