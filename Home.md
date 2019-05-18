@@ -29,9 +29,12 @@ Cuándo el usuario y el conductor lleguen a un acuerdo con el valor de la carrer
 
 ## Modelo de componentes
 
-![](https://github.com/k26duran/ProyectoARSW/blob/master/img/Components.PNG)
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/DiagramaComponentes.PNG)
 
+## Modelo de despliegue
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/diagramaDespliegue.PNG)
 
+## 
 
 ## Deploy backend Heroku 
 [![Deploy to Heroku](https://www.herokucdn.com/deploy/button.png)](https://backarsw.herokuapp.com/)
@@ -69,8 +72,13 @@ RequestMapping :  "v1/viajes"
 ```
 
 ### Support browsers
-![](https://github.com/k26duran/ProyectoARSW/blob/master/img/AngularSupport.PNG)
+#### Mobile 
 
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/bootstrap4SupportMobile.PNG)
+
+#### Explorer
+
+![](https://github.com/k26duran/ProyectoARSW/blob/master/img/bootstrap4SupportExplorer.PNG)
 
 
 
